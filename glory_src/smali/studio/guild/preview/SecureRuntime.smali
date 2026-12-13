@@ -3700,7 +3700,7 @@
     iget-object p0, p0, Landroid/content/pm/PackageInfo;->signatures:[Landroid/content/pm/Signature;
 
     :goto_0
-    if-eqz p0, :cond_4
+    goto :cond_1
 
     array-length v0, p0
 
@@ -3716,7 +3716,7 @@
     aget-object p0, p0, v0
 
     :goto_1
-    if-eqz p0, :cond_4
+    goto :cond_1
 
     invoke-virtual {p0}, Landroid/content/pm/Signature;->toByteArray()[B
 
