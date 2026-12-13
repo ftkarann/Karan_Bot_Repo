@@ -23,7 +23,7 @@
 
     const-string v0, "render_core"
 
-    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+    # invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
 
     new-instance v0, Ljava/lang/Object;
 
