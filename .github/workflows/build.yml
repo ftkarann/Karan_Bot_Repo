@@ -1,0 +1,31 @@
+name: Build Karan Bot APK
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+    - name: Install Apktool and Zipalign
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y apktool zipalign
+    - name: Setup Android SDK (for apksigner)
+      uses: android-actions/setup-android@v3
+    - name: Build APK with Apktool
+      run: apktool b glory_src -o Karan_Bot_Unsigned.apk
+    - name: Zipalign APK
+      run: zipalign -v -p 4 Karan_Bot_Unsigned.apk Karan_Bot_Aligned.apk
+    - name: Sign APK
+      run: |
+        keytool -genkey -v -keystore karan_key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias karan -storepass 123456 -keypass 123456 -dname "CN=Karan"
+        apksigner sign --ks karan_key.jks --ks-pass pass:123456 --out Karan_Bot_Final.apk Karan_Bot_Aligned.apk
+    - name: Upload APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: Karan-Bot-APK
+        path: Karan_Bot_Final.apk
