@@ -1,0 +1,28 @@
+.class public final synthetic Lo/s2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnKeyListener;
+
+
+# virtual methods
+.method public final onKey(Landroid/content/DialogInterface;ILandroid/view/KeyEvent;)Z
+    .locals 0
+
+    sget-boolean p1, Lstudio/guild/preview/MainActivity;->u0:Z
+
+    const/4 p1, 0x4
+
+    if-ne p2, p1, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    return p1
+.end method

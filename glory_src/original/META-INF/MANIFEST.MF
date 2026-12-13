@@ -1,0 +1,311 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 8.7.3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: ATCZYMWOFKJFct3Ov9MTh9+TiiSaxvwFd8mbKqaQ6rA=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: fc8TDUh0Jw5FDexQZJMEwPVvjIZuK9ACUwqmZBPYjC0=
+
+Name: META-INF/version-control-info.textproto
+SHA-256-Digest: ONN3r6drY2Tlv1Uc9P/sGogaRhAqAEf1I/vxSODfaSg=
+
+Name: assets/chaquopy/app.imy
+SHA-256-Digest: AH9Si1/4KD8EQRXNR2JjTUai1W7WcopaD0oAmr717Gc=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_bz2.cpython-311.so
+SHA-256-Digest: 4RIOjVjOz0bcyYG8O48ZTD1kY/9z8TR+S2RqwVxyKEU=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_ctypes.cpython-311.s
+ o
+SHA-256-Digest: WL5A8n9vgh2HQodO0dL1UykhxN0YWrBRs3cJNSG1s7Y=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_datetime.cpython-311
+ .so
+SHA-256-Digest: 59GGWV5Lb9lU/5xcfXPMtfjbsZEjXIwZUAOuT9xZVXA=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_lzma.cpython-311.so
+SHA-256-Digest: zZw6BFOukNBRTz7MK9PfgyQ9ZmUmGlxmc8v7en//CCs=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_random.cpython-311.s
+ o
+SHA-256-Digest: TLm0KGrgFU6ob8RBKpzTOsAAGQhuB6iULVqwPd0rrcY=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_sha512.cpython-311.s
+ o
+SHA-256-Digest: ozinOkHku3drewnPPcPGYreCOIDysdc5UyD1+DrY0ko=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_struct.cpython-311.s
+ o
+SHA-256-Digest: 6teS9AybRg3+UzlgA5p3fgkqp1qeclAWMg3yeWUwH5k=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/binascii.cpython-311.
+ so
+SHA-256-Digest: VH+TnHbjhd05N4mFnu7LBlizLxXnbzqWhNQ6XX+D09Q=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/java/chaquopy.so
+SHA-256-Digest: awhtErFKKVyOZzC/ZkatIVMN3iOrdmzma2H/aKZo8a8=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/math.cpython-311.so
+SHA-256-Digest: EBfa4OUXgLZdztZ5fSzrFLtfNaxxLJ5mEJ+g30ISvRE=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/mmap.cpython-311.so
+SHA-256-Digest: zoW0bERWw0eoVr9WT6IoLrUR+2V4ntZv2i/o864vuvs=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/zlib.cpython-311.so
+SHA-256-Digest: 2Cg7EEA22VbCm+Rsm+M2y4fqQULELAzJjK9VKKxTR0M=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/_bz2.cpython-311.so
+SHA-256-Digest: qExLag3eYow7nBYdBRwf7EUxnMKL9KrlDA0NkZYnIqo=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/_ctypes.cpython-311
+ .so
+SHA-256-Digest: 8NCPwIZhL9lrs5tVJUEf3zHNy5kMl4B+PV2oliwfuVE=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/_datetime.cpython-3
+ 11.so
+SHA-256-Digest: gS1hJuEHJzZ6+x9+4kiqUi2LGMBm59xbHx/dqLFTTiY=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/_lzma.cpython-311.s
+ o
+SHA-256-Digest: /AiIJffCwBWy2dlnB+TZ1Aa/TXA1hBFIK9AYUDZJuKc=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/_random.cpython-311
+ .so
+SHA-256-Digest: oRorczUv6/QLCq3J8f3jjQ/9ft+EGLRIj7fJwyAOfRI=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/_sha512.cpython-311
+ .so
+SHA-256-Digest: +D8EHb8nML6hKcJurEuhGsfokz9j18Inx1S7CrqcGCw=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/_struct.cpython-311
+ .so
+SHA-256-Digest: PhKo5eXJ9A7xGS5jNveBketAQhzfWOwBj4fLEE2ahaA=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/binascii.cpython-31
+ 1.so
+SHA-256-Digest: KU5H8Onci739V9jc2Dm8NMDDNi0IK57OEoytfZ40OJM=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/java/chaquopy.so
+SHA-256-Digest: xeIf/p3pqThmy8JnLjPDxJdeyBRnkOjUXxTd2JL4AB4=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/math.cpython-311.so
+SHA-256-Digest: S6TF21SUtA4+QkIjwqL3yaKLbNL+aF9SL7UwzsGc7FU=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/mmap.cpython-311.so
+SHA-256-Digest: dukLgYi4pajyC6h3B/7NMi4aLiVznLRD3dLwY2G7w98=
+
+Name: assets/chaquopy/bootstrap-native/armeabi-v7a/zlib.cpython-311.so
+SHA-256-Digest: pwKSKftQCxgeN3RWUcQg/5FyPt2KfndJLlh51esmsSk=
+
+Name: assets/chaquopy/bootstrap.imy
+SHA-256-Digest: i7PId/eZU9eolOSPWQ1480XIwHNjjpB0627/6AOPj/U=
+
+Name: assets/chaquopy/build.json
+SHA-256-Digest: J1o0anKudVVRHPcNoxaLkSTqjcjrOvJtxmQQeaZPzjE=
+
+Name: assets/chaquopy/cacert.pem
+SHA-256-Digest: LvUq1WtIA+JkBFyRXlXCNsv6BFuEuB7+/CGKGetEvSs=
+
+Name: assets/chaquopy/requirements-arm64-v8a.imy
+SHA-256-Digest: hnUAF4rOs36L4eQ6D6N0nhyrOHkLpxKURVqaW4bRLE0=
+
+Name: assets/chaquopy/requirements-armeabi-v7a.imy
+SHA-256-Digest: mbaB/n41/iaiew+5egrW35599Pqr/EdtQh/qWy318nk=
+
+Name: assets/chaquopy/requirements-common.imy
+SHA-256-Digest: Av1IKBMdvHwEepOu/QwUh9zSX0Ud21I7KIGQU3axEfw=
+
+Name: assets/chaquopy/stdlib-arm64-v8a.imy
+SHA-256-Digest: HVLeqkwwqjgmXK/hDVXuqRGeIcbJgkLbHWpqc8SeCTk=
+
+Name: assets/chaquopy/stdlib-armeabi-v7a.imy
+SHA-256-Digest: 2SigHNJbV3DwWR9n7onpXRxSZ4EaEYqMd2rYxlnXMzs=
+
+Name: assets/chaquopy/stdlib-common.imy
+SHA-256-Digest: W4U9VjG49IL08YGvPXuBYsF/RA2l6vxeH2SyP69T93M=
+
+Name: assets/lang/ar.json
+SHA-256-Digest: hGBeqk2pyYtWUztbepfeWAVIHpYMG+8UxauVMA/tIOo=
+
+Name: assets/lang/bn.json
+SHA-256-Digest: LIPmkw2+NXBmvF2fojurWSxoSs6kOqfBPgj5l4SxXPw=
+
+Name: assets/lang/en.json
+SHA-256-Digest: dpXU0VRbiH2WlkygIsKVPo3PcsN/6KvnqFlEgmD6qyE=
+
+Name: assets/lang/es.json
+SHA-256-Digest: IOMsx67hqy1e01CejmlZK1K3DCeQIeWTlGWRv8G/eIk=
+
+Name: assets/lang/hi.json
+SHA-256-Digest: 4QHRkYGhJ4x0uc9xNLBcomPoK1DzEXXgiRWTcYX77k0=
+
+Name: assets/lang/id.json
+SHA-256-Digest: OYW8BzS5V1wMNndpcvh9KcH7l1lYsNCaCnqV+MsIr+U=
+
+Name: assets/lang/ms.json
+SHA-256-Digest: qJxMRdWhBHMMd9ZfPVrcHrZB0S1V93yH0wp/udX+0VI=
+
+Name: assets/lang/pt.json
+SHA-256-Digest: 11e4XwUaL770Hd2de3kiXO1HT3tNx9nGd2k/xJHO5qU=
+
+Name: assets/lang/ru.json
+SHA-256-Digest: aOYQM935RNZVZqVgyedh4NlyZ99bOtMNF7X+j1Pupac=
+
+Name: assets/lang/th.json
+SHA-256-Digest: j1RtzkBf/5JeVQYhxTnKSCAkMKeyp/XHjPzfX30HwFI=
+
+Name: assets/lang/tl.json
+SHA-256-Digest: aeRM7Lu5a0d/e+f5tno/LRYr18WStsRrT4jDsH/VrZ4=
+
+Name: assets/lang/ur.json
+SHA-256-Digest: 1QlwQ5C8sGdJFeADcVOvmv8ko/YQQhOJkjjU7YO64UE=
+
+Name: assets/lang/vi.json
+SHA-256-Digest: UNYIR7X0jG8h3GseNCVwi7OCuHFUs5IUINLhATSMFKc=
+
+Name: assets/lang/zh.json
+SHA-256-Digest: 0jBlw6jV06bi2th6F46YXlkoQcgEXbsl+u3B0OGIVOU=
+
+Name: assets/runtime_manifest.json
+SHA-256-Digest: weYwL9ZqF/S4gL4OMcsNIu0hME4Eg/N6Do1mCfoVRHk=
+
+Name: classes.dex
+SHA-256-Digest: 7doS8az/g6+LB7wAUlXiINLCU7Qep6iOHikcoaAQ0NU=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: 5e7KY/TFY1Zg0wZXek4wkmgzUTy0fiDs6prmu8MSWZU=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: U5uFwkA/bvBjgWGtmd97ESVkEulBEzXtLqOTGj79fHY=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: WabWMrip9duibyponDhl4ZU1HffDwIqhZp/g35+euIM=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: x2two9sezL5C6pGlNmfXZh7fxhVAnT1uV0tYQ7HioF4=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: ISp2IKhl7j4nZ3SWOlDzvtoqhJ/5GPiSV/NVviLhV0Y=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: K4d14aq9SpXb/EzZwMyf8DBYIC39nNfuWHW6Ppcg8ig=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: H1IQypQBSLglLVQguATSVotLvhGGTwKQp3xXYnfamFc=
+
+Name: lib/arm64-v8a/libchaquopy_java.so
+SHA-256-Digest: RHBSxmEYFrtepGJtwBriUlDpz8l5txj4p1Y22fx0qnU=
+
+Name: lib/arm64-v8a/libcrypto_chaquopy.so
+SHA-256-Digest: dmwXRLMtpiTKeNOZaAa0NjHygiJXa6gLtWiOXDBB8L4=
+
+Name: lib/arm64-v8a/libcrypto_python.so
+SHA-256-Digest: 4Tc0N3N3YDzanC6m1hcfxNY52KB2gFCooizao7QPDs4=
+
+Name: lib/arm64-v8a/libpython3.11.so
+SHA-256-Digest: qdg+k7gpWtqBPkWo3pPa5IYGzsK9V4qdRpQk4NUmGp8=
+
+Name: lib/arm64-v8a/libpython3.so
+SHA-256-Digest: K1+LUNHWAH+jT+N/AvACUg21VoHHry+IEedrB2KxjK8=
+
+Name: lib/arm64-v8a/librender_core.so
+SHA-256-Digest: vx5iv91/qFIyzxPk79QzjQgAFKo0LeXP/QTnHe9EHqc=
+
+Name: lib/arm64-v8a/libsqlite3_chaquopy.so
+SHA-256-Digest: HjSNzu+cRnVOa+FPKljm00RBr7A5dLNvoHEPjuUOvy0=
+
+Name: lib/arm64-v8a/libsqlite3_python.so
+SHA-256-Digest: 6MnCYBIkShdQE9FxiKZTAKvtuUa9lZtbWfwZtj37krk=
+
+Name: lib/arm64-v8a/libssl_chaquopy.so
+SHA-256-Digest: Ak16dpbniUQ2QmRd81kpmUqopKPLTUay/nQV1k+aIoI=
+
+Name: lib/arm64-v8a/libssl_python.so
+SHA-256-Digest: xU474NIcQ9kIsIkdjId1eF9ARcFo0hEFtyhPiJU4OUQ=
+
+Name: lib/armeabi-v7a/libchaquopy_java.so
+SHA-256-Digest: qGwXLuAxzSb2mMSZQugNHSqAyXKb6L76HyRMddNe4y4=
+
+Name: lib/armeabi-v7a/libcrypto_chaquopy.so
+SHA-256-Digest: eIRKWD92cXtCagejuwXrNRUJi4otSHSC99paZZcfNcU=
+
+Name: lib/armeabi-v7a/libcrypto_python.so
+SHA-256-Digest: Ych767Qrys+CfWw8ke99uukzIG2ZB5zy4X9gsfU0TRw=
+
+Name: lib/armeabi-v7a/libpython3.11.so
+SHA-256-Digest: 80+cvF+Z28833QMdY5eL5JxBnBJYhC8fwZvGIdkE+EE=
+
+Name: lib/armeabi-v7a/libpython3.so
+SHA-256-Digest: hfzApTKmqx8Yo7Z14L2tgEpNhBh72g/iN+LMYghDjAc=
+
+Name: lib/armeabi-v7a/librender_core.so
+SHA-256-Digest: sjnFJz6pcSn+7bnes1UX2ARYOLrw1LrYXCwWgPdN5LE=
+
+Name: lib/armeabi-v7a/libsqlite3_chaquopy.so
+SHA-256-Digest: sNQmypzZ2hIPGoCP4aBdcHNQT1gmDq9TJ/RIlyO5ECY=
+
+Name: lib/armeabi-v7a/libsqlite3_python.so
+SHA-256-Digest: ID/TwZ2UJnVikJZc3NNe1e3D9HG8BubYZeVK7AkMkLY=
+
+Name: lib/armeabi-v7a/libssl_chaquopy.so
+SHA-256-Digest: ypiIg6zv4hvAN2C7luImAQ9Q/mGeRWEpZ6LGMSQQ66U=
+
+Name: lib/armeabi-v7a/libssl_python.so
+SHA-256-Digest: InBus0rP3QM5rbsV+uytGkjFdcUuFeN/JlpjIgJ1en4=
+
+Name: res/0K.xml
+SHA-256-Digest: Bi1QoM6eyEF9QJGCK89imyia3w371+RPR2VAVGY+O6M=
+
+Name: res/1o.png
+SHA-256-Digest: 4ofJZq+5Xe+m6zBaEbpFvBm0tlKH13NqrdkFYQ1LMnw=
+
+Name: res/7Y.xml
+SHA-256-Digest: ttJsOmT1DtwYMHhF8ooslJpYsf0fhfOru0jr9F35Fpw=
+
+Name: res/9v.xml
+SHA-256-Digest: CfFmyeTdk+idlU2QwVZ+pHEyB14omHzOPDC09NcmrUg=
+
+Name: res/BW.xml
+SHA-256-Digest: Bi1QoM6eyEF9QJGCK89imyia3w371+RPR2VAVGY+O6M=
+
+Name: res/Ec.xml
+SHA-256-Digest: ytK4bo0xJb/9RUR3dvzT5CHEn3CO96N044Bmt6mO0WE=
+
+Name: res/LP.xml
+SHA-256-Digest: RJ8y2VGQPHYcKCvTSpNsweTuhXdlsN4pZyBIsmIZN6E=
+
+Name: res/Ln.xml
+SHA-256-Digest: Zj9Tr+1z1Wo5Knip0PeNxlxY2eRzb2Bm59l4UInTpEM=
+
+Name: res/X-.xml
+SHA-256-Digest: qgcBZCT9Ve58Y2QyGgX8Yx5vQDZQdnbofbSn+ddOGWk=
+
+Name: res/lJ.xml
+SHA-256-Digest: sN+5Y3M5O/KdiIe+GycY15IBjzGgfJevgKHb6+h45BI=
+
+Name: res/qS.xml
+SHA-256-Digest: vi/+WEIE8h2DE97x7fqdajSgXy6rfjJGCCCuX14WkPY=
+
+Name: res/rF.xml
+SHA-256-Digest: ZU2pTC3mIAe5J4ek/+GOaEOBJHV/iqQWhKnCu8J+aK0=
+
+Name: res/rj.png
+SHA-256-Digest: tOU/NtR8VFDDQ13+UeAhc0voFWGmQCLSRZ70nKYZH2c=
+
+Name: res/tE.xml
+SHA-256-Digest: 6tv14sdcLZlJIQSJO717kLLWAhNqJHy9musmI4Wzih4=
+
+Name: res/x3.xml
+SHA-256-Digest: UuN1vW7P5g5Z2DWxCzZReQBsfckEcbFRFnUvsj8lvvM=
+
+Name: res/xe.xml
+SHA-256-Digest: D/PyHK/hWKAzhrXowjWkcSSk5AJknNhIx45WMecDVw4=
+
+Name: res/xf.xml
+SHA-256-Digest: bnKIuxa6kLvno5OVBNSjgrQIdA/VueqWtWqx47cE8hI=
+
+Name: resources.arsc
+SHA-256-Digest: YUBl51IxmzlfITgumeG2pSFoFEFw/c8BRn+wsNm+oOU=
+
