@@ -10,12 +10,10 @@ jobs:
       with:
         java-version: '17'
         distribution: 'temurin'
-    - name: Install Apktool and Zipalign
+    - name: Install Tools
       run: |
         sudo apt-get update
-        sudo apt-get install -y apktool zipalign
-    - name: Setup Android SDK (for apksigner)
-      uses: android-actions/setup-android@v3
+        sudo apt-get install -y apktool zipalign apksigner
     - name: Build APK with Apktool
       run: apktool b glory_src -o Karan_Bot_Unsigned.apk
     - name: Zipalign APK
