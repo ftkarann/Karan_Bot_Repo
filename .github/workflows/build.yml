@@ -13,9 +13,17 @@ jobs:
     - name: Install Tools
       run: |
         sudo apt-get update
-        sudo apt-get install -y apktool zipalign apksigner
+        sudo apt-get install -y zipalign apksigner wget unzip
+    - name: Download Apktool and Aapt2
+      run: |
+        wget https://github.com/iBotPeaches/Apktool/releases/download/v2.9.3/apktool_2.9.3.jar -O apktool.jar
+        wget https://dl.google.com/dl/android/maven2/com/android/tools/build/aapt2/8.2.0-10154469/aapt2-8.2.0-10154469-linux.jar -O aapt2.jar
+        unzip -o aapt2.jar aapt2
+        chmod +x aapt2
     - name: Build APK with Apktool
-      run: apktool b glory_src -o Karan_Bot_Unsigned.apk
+      run: |
+        export PATH=$PATH:$PWD
+        java -jar apktool.jar b glory_src -o Karan_Bot_Unsigned.apk
     - name: Zipalign APK
       run: zipalign -v -p 4 Karan_Bot_Unsigned.apk Karan_Bot_Aligned.apk
     - name: Sign APK
